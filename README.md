@@ -1,21 +1,21 @@
 # Surviving the Abyss 非破壊日本語化パッチ
 
-Steam 版『**Surviving the Abyss**』（Windows 64bit）を日本語化する非破壊パッチです。  
+Steam 版『**Surviving the Abyss**』（Windows 64bit）を日本語化する非破壊パッチです。
 ゲームのインストールフォルダにファイルを置くだけで日本語化され、置いたファイルを削除すれば元の英語状態に戻ります。
 
 ## ダウンロード
 
-右側の **[Releases](https://github.com/masashi134/surviving-the-abyss-jp-patch/releases)** から最新版（`SurvivingTheAbyss_JP_Patch_v1.2.zip`）をダウンロードしてください。
+右側の **[Releases](https://github.com/masashi134/surviving-the-abyss-jp-patch/releases)** から最新版（`SurvivingTheAbyss_JP_Patch_v1.3.zip`）をダウンロードしてください。
 
 ## 導入手順
 
-1. ダウンロードした `SurvivingTheAbyss_JP_Patch_v1.2.zip` を解凍します。
+1. ダウンロードした `SurvivingTheAbyss_JP_Patch_v1.3.zip` を解凍します。
 2. 中に入っている以下の **3 つのファイル** を、ゲームのインストールフォルダにそのままコピーします。
    - `winmm.dll`
    - `AbyssJP.dll`
    - `AbyssJP_text.tsv`
-   - Steam 版の標準フォルダ例：  
-     `C:\Program Files (x86)\Steam\steamapps\common\Surviving The Abyss`  
+   - Steam 版の標準フォルダ例：
+     `C:\Program Files (x86)\Steam\steamapps\common\Surviving The Abyss`
      （`Surviving the Abyss.exe` があるフォルダです）
 3. 通常通り Steam からゲームを起動すると日本語でプレイできます。
 
@@ -36,6 +36,10 @@ Steam 版『**Surviving the Abyss**』（Windows 64bit）を日本語化する�
 
 ## 更新履歴
 
+### v1.3
+- 目標達成報酬の `資源獲得 : STEEL` / `QUARTZGLASS` 等の動的挿入資源名を自動日本語化。
+- アラート通知 `NEW BIOME EXPEDITIONS AVAILABLE` を日本語化。
+
 ### v1.2
 - 受信トレイの未訳イベント（`MessageObject` 全 20 件）を日本語化し、色タグや全角引用符が混ざる文面にも対応。
 - テックツリー・施設機能、クローン研究所のホバー説明、資源ツールチップ＆枯渇警告（`QuartzGlass` 等）、キー設定、動的表記（`-3 DAILY` 等）を追加翻訳。
@@ -49,9 +53,3 @@ Steam 版『**Surviving the Abyss**』（Windows 64bit）を日本語化する�
 - 初回リリース（全 33 テーブル・3,475 文＋直書き UI 文字列約 500 件を日本語化）。
 - 原文と訳文を一文ずつ突き合わせた対訳チェックを実施し、誤訳・用語の揺れ・口調の混在を修正。
 - イントロ・エンディング両ムービーの同期日本語字幕（焼き込み英語字幕マスク付き）を実装。
-- タイトル画面・設定画面・チュートリアル・テックツリー・ゲーム内 HUD での実機表示を確認済み。
-
-## 注意事項・免責
-
-- 本パッチは非公式のファンメイド日本語化パッチです。開発元・販売元とは一切関係ありません。
-- ご利用は自己責任でお願いいたします。ゲームのアップデートにより動作しなくなる場合があります。
