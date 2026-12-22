@@ -5,11 +5,11 @@ Steam 版『**Surviving the Abyss**』（Windows 64bit）を日本語化する�
 
 ## ダウンロード
 
-右側の **[Releases](https://github.com/masashi134/surviving-the-abyss-jp-patch/releases)** から最新版（`SurvivingTheAbyss_JP_Patch_v1.1.zip`）をダウンロードしてください。
+右側の **[Releases](https://github.com/masashi134/surviving-the-abyss-jp-patch/releases)** から最新版（`SurvivingTheAbyss_JP_Patch_v1.2.zip`）をダウンロードしてください。
 
 ## 導入手順
 
-1. ダウンロードした `SurvivingTheAbyss_JP_Patch_v1.1.zip` を解凍します。
+1. ダウンロードした `SurvivingTheAbyss_JP_Patch_v1.2.zip` を解凍します。
 2. 中に入っている以下の **3 つのファイル** を、ゲームのインストールフォルダにそのままコピーします。
    - `winmm.dll`
    - `AbyssJP.dll`
@@ -35,6 +35,11 @@ Steam 版『**Surviving the Abyss**』（Windows 64bit）を日本語化する�
 - **訳文の編集に対応**: `AbyssJP_text.tsv`（UTF-8 TSV）をテキストエディタで編集すれば、お好みの訳文に調整できます。
 
 ## 更新履歴
+
+### v1.2
+- 受信トレイの未訳イベント（`MessageObject` 全 20 件）を日本語化し、色タグや全角引用符が混ざる文面にも対応。
+- テックツリー・施設機能、クローン研究所のホバー説明、資源ツールチップ＆枯渇警告（`QuartzGlass` 等）、キー設定、動的表記（`-3 DAILY` 等）を追加翻訳。
+- 海洋生物のレア度表示が `_Wildlife…RarityText` になる不具合を修正し、`鉄くず` を `鋼鉄スクラップ` に表記統一。
 
 ### v1.1
 - テックツリー内のカード研究名およびコスト表示（「無料」など）がステンシルマスクの影響で非表示になる不具合を修正。
